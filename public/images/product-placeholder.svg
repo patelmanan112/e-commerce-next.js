@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="16" fill="#F1F5F9" />
+  <rect x="140" y="80" width="120" height="120" rx="16" fill="#CBD5E1" />
+  <circle cx="176" cy="120" r="14" fill="#94A3B8" />
+  <path d="M150 185l35-38 26 26 18-18 21 30H150Z" fill="#64748B" />
+  <text x="200" y="236" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#475569">NextMart Product</text>
+</svg>

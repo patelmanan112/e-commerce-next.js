@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 48" fill="none">
+  <rect x="2" y="4" width="40" height="40" rx="10" fill="#2563EB" />
+  <path d="M14 19h16l-1.8 11.5a2 2 0 0 1-2 1.7H17.8a2 2 0 0 1-2-1.7L14 19Z" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round" />
+  <path d="M18 19v-2.5a4 4 0 0 1 8 0V19" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" />
+  <text x="52" y="31" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#0F172A">NextMart</text>
+</svg>
